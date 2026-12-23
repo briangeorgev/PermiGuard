@@ -6,7 +6,7 @@
 
 # Project Objectives
 
-# Scan applications installed on an Android device.
+Scan applications installed on an Android device.
 
 # Identify permissions granted to individual applications.
 
